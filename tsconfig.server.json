@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "module": "CommonJS",
+    "outDir": "./dist",
+    "rootDir": "./server",
+    "esModuleInterop": true,
+    "strict": true
+  },
+  "include": ["server/**/*"]
+}
